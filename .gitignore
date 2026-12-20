@@ -1,0 +1,37 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.coverage
+coverage.xml
+htmlcov/
+
+# Local data: raw downloads and intermediate tables are never published (root folder only; the
+# package's own src/herdbench/data/ holds the published panel and is tracked)
+/data/
+/derived/
+# The two published Parquet files are tracked once, in src/herdbench/data/ (byte-identical, test-enforced)
+/results/*.parquet
+*.part
+*.tmp
+
+# Secrets
+.env
+.env.*
+
+# Operating systems and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
